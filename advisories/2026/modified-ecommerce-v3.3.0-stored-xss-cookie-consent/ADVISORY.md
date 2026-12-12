@@ -7,7 +7,7 @@
 | **Title**              | Stored Cross-Site Scripting (XSS) in `admin/cookie_consent.php`                                                       |
 | **Affected Product**   | modified eCommerce Shopsoftware                                                                                       |
 | **Affected Versions**  | <= v3.3.0                                                                                                             |
-| **Fixed Versions**     | none available at time of writing                                                                                     |
+| **Fixed Versions**     | v3.3.1                                                                                     |
 | **CWE**                | [CWE-79](https://cwe.mitre.org/data/definitions/79.html): Improper Neutralization of Input During Web Page Generation |
 | **Vulnerability Type** | Stored Cross-Site Scripting (XSS)                                                                                     |
 | **CVSS v3.1 Score**    | 3.5 (Low)                                                                                                             |

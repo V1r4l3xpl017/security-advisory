@@ -7,7 +7,7 @@
 | **Title**             | Blind Time-Based SQL Injection in `admin/accounting.php`                                                      |
 | **Affected Product**  | modified eCommerce Shopsoftware                                                                               |
 | **Affected Versions** | <= v3.3.0                                                                                                     |
-| **Fixed Versions**    | none available at time of publication                                                                         |
+| **Fixed Versions**    | v3.3.1                                                                         |
 | **CWE**               | CWE-89: Improper Neutralization of Special Elements used in an SQL Command                                    |
 | **CVSS v3.1 Score**   | 3.8 (Low)                                                                                                     |
 | **CVSS v3.1 Vector**  | AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N                                                                           |
