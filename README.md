@@ -8,7 +8,8 @@ This repository contains documentation only — no runnable code. Each advisory 
 
 | CVE | Product | Type (CWE) | CVSS | Status | Published |
 |-----|---------|-----------|------|--------|-----------|
-| _None yet_ | | | | | |
+| Not Assigned Yet | [modified-shop: XSS on cookie_consent.php](https://github.com/modified-shop/modified-shop/security/advisories/GHSA-g8c3-94fv-p3qr) | [CWE-79](https://cwe.mitre.org/data/definitions/79.html) | 3.5 (Low) | Published | 2026-12-08 |
+| Not Assigned Yet | [modified-shop: Blind Time-Based SQLi in accounting.php](https://github.com/modified-shop/modified-shop/security/advisories/GHSA-hp6v-pjgq-q8pw) | [CWE-89]() | 3.8 (Low) | Published | 2026-12-08 | 
 
 Advisories are stored under [`advisories/<year>/<CVE-ID or slug>/`](advisories/). Each directory holds an `ADVISORY.md` and, when applicable, the CVE JSON 5 record.
 
