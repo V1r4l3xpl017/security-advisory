@@ -2,14 +2,14 @@
 
 | Field                 | Value                                                                                                         |
 | --------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Advisory ID**       | [GHSA-hp6v-pjgq-q8pw](https://github.com/modified-shop/modified-shop/security/advisories/GHSA-hp6v-pjgq-q8pw) |
-| **CVE ID**            | not assigned yet                                                                                              |
+| **Advisory ID**       | [GHSA-hp6v-pjgq-q8pw](https://github.com/modified-shop/modified-shop/security/advisories/GHSA-hp6v-pjgq-q8pw) ;  |
+| **CVE ID**            | [CVE-2026-151100](https://nvd.nist.gov/vuln/detail/cve-2026-151100)                                                                                              |
 | **Title**             | Blind Time-Based SQL Injection in `admin/accounting.php`                                                      |
 | **Affected Product**  | modified eCommerce Shopsoftware                                                                               |
 | **Affected Versions** | <= v3.3.0                                                                                                     |
-| **Fixed Versions**    | v3.3.1                                                                         |
+| **Fixed Versions**    | v3.3.1                                                                                                        |
 | **CWE**               | CWE-89: Improper Neutralization of Special Elements used in an SQL Command                                    |
-| **CVSS v3.1 Score**   | 3.8 (Low)                                                                                                     |
+| **CVSS v3.1 Score**   | Vendor: 3.8 (Low) // VulDB : 6.3 (Medium)                                                                     |
 | **CVSS v3.1 Vector**  | AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N                                                                           |
 | **Reporter**          | [V1r4l3xpl017](https://github.com/V1r4l3xpl017), [Bl4dSc4n](https://github.com/carlosalbertotuma)             |
 | **Vendor**            | modified-shop.org                                                                                             |
@@ -195,6 +195,7 @@ if (isset($_POST['access']) && is_array($_POST['access'])) {
 | 2026-11-19 | Second vendor contact through email                                  |
 | 2026-11-19 | Vendor acknowledged; Fix in main branch                              |
 | 2026-12-08 | Fix released and Advisory public disclosed                           |
+| 2026-12-14 | CVE created and NVD publish                                          |
 
 ---
 

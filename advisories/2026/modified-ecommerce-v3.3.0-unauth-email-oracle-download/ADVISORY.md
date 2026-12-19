@@ -3,7 +3,7 @@
 | Field                  | Value                                                                                                                                                                                                              |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Advisory ID**        | [GHSA-3qgh-m8xg-5x38](https://github.com/modified-shop/modified-shop/security/advisories/GHSA-3qgh-m8xg-5x38)                                                                                                                                                                                                       |
-| **CVE ID**             | CVE-2026-150615                                                                                                                                                                                                     |
+| **CVE ID**             | [CVE-2026-150615](https://nvd.nist.gov/vuln/detail/cve-2026-150615)                                                                                                                                                                                                     |
 | **Title**              | Missing Rate Limiting on Customer Email Verification Oracle in `download.php`                                                                                                                                      |
 | **Affected Product**   | modified eCommerce Shopsoftware                                                                                                                                                                                    |
 | **Affected Versions**  | <= v3.3.0                                                                                                                                                                                                          |
@@ -139,6 +139,6 @@ if (isset($_GET['action']) && $_GET['action'] == 'process') {
 | 2026-11-19 | Second vendor contact through email                                                                               |
 | 2026-11-19 | Vendor acknowledged; fix in main branch                                                                           |
 | 2026-12-08 | Fix released and Advisory public disclosed                                                                        |
-| 2026-12-12 | CVE Reserved by VulDB                                                                                                 |
+| 2026-12-14 | CVE Published on NIST                                                                                                 |
 
 ---
